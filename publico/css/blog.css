@@ -1,0 +1,13 @@
+/* Lista de entradas del blog. */
+.blog{padding-top:4rem;padding-bottom:3rem}
+.blog article{display:grid;grid-template-columns:3fr 9fr;gap:.5rem 3rem;padding:2.75rem 0}
+.blog article+article{border-top:2px solid color-mix(in srgb,var(--tinta),transparent 70%)}
+.blog article:first-child{padding-top:0}
+.blog time{padding-top:.35rem}
+.blog h2{font-size:clamp(1.6rem,2.6vw,2.2rem);margin-bottom:.8rem}
+.blog h2 a{text-decoration:none}
+.blog h2 a:hover{text-decoration:underline}
+
+@media (max-width:860px){
+  .blog article{grid-template-columns:minmax(0,1fr)}
+}

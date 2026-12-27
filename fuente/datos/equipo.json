@@ -1,0 +1,60 @@
+[
+  {
+    "nombre": "AzriaH",
+    "rol": "Ilustradora y diseñadora",
+    "foto": "azriah.webp"
+  },
+  {
+    "nombre": "Gato",
+    "rol": "Programador y tester",
+    "foto": "gato.webp"
+  },
+  {
+    "nombre": "Hoyuse",
+    "rol": "CEO de ChurrOS",
+    "foto": "hoyuse.webp"
+  },
+  {
+    "nombre": "Mimiko",
+    "rol": "Ilustradora y diseñadora",
+    "foto": "micow.webp"
+  },
+  {
+    "nombre": "Zero",
+    "rol": "Ilustrador y diseñador",
+    "foto": "zero.webp"
+  },
+  {
+    "nombre": "Juan David",
+    "rol": "Desarrollador web"
+  },
+  {
+    "nombre": "Daniel de Anda",
+    "rol": "Desarrollador web"
+  },
+  {
+    "nombre": "Lauty",
+    "rol": "Desarrollador web",
+    "foto": "lauty.webp"
+  },
+  {
+    "nombre": "Calebsau13",
+    "rol": "Tester",
+    "foto": "calebsau13.webp"
+  },
+  {
+    "nombre": "Cristopher",
+    "rol": "Debugger",
+    "foto": "cristopher.webp"
+  },
+  {
+    "nombre": "AlxzndrFA",
+    "rol": "Programador y coordinador",
+    "foto": "alxzndrfa.webp"
+  },
+  {
+    "nombre": "DylanDev",
+    "rol": "Desarrollador general",
+    "foto": "dylandev.webp"
+  }
+]

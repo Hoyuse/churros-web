@@ -1,0 +1,31 @@
+titulo: Descargar ChurrOS {{version}}
+descripcion: Descarga ChurrOS {{version}} con XFCE o Niri, comprueba la imagen y consulta las versiones anteriores.
+estilos: interior descargas
+guiones: copiar
+---
+<section class="cabecera"><div class="ancho"><h1>Descarga ChurrOS {{version}}</h1><p>Publicada el {{fecha_version}}. Puedes probarla desde la USB antes de instalar nada.</p></div><div class="repisa sigue"><img src="/img/churros.webp" width="330" height="260" alt=""></div></section>
+<section class="mesa" id="ediciones"><div class="ancho">
+  <h2 class="oculto">Ediciones</h2>
+  {{ediciones}}
+  {{requisitos}}
+</div></section>
+<section class="ancho instalar" id="comprobar">
+  <div class="intro">
+    <h2>Comprueba la descarga</h2>
+    <p>Una ISO dañada da errores raros al instalar. Esto tarda un minuto.</p>
+    <p><a href="/wiki/Verificar-la-ISO-con-SHA-256.html">Más detalles en la wiki</a></p>
+  </div>
+  <div class="pasos">
+    <p>Guarda <a href="{{descargas}}/SHA256SUMS-{{version}}">SHA256SUMS-{{version}}</a> junto a la ISO y ejecuta esto en Linux. Al lado de tu ISO debe decir «OK» o «La suma coincide».</p>
+    {{verificar}}
+    <p>¿Ya la tienes? Graba la USB desde <a href="/wiki/Crear-un-USB-desde-Windows.html">Windows</a>, <a href="/wiki/Crear-un-USB-desde-Linux.html">Linux</a> o <a href="/wiki/Crear-un-USB-desde-macOS.html">macOS</a> y sigue la <a href="/wiki/Instalar-ChurrOS-paso-a-paso.html">instalación paso a paso</a>.</p>
+  </div>
+</section>
+<section class="ancho anteriores" id="anteriores">
+  <h2>Versiones anteriores</h2>
+  <p>Solo por si necesitas una en concreto: ya no reciben arreglos. Si tienes ChurrOS instalado, actualiza desde Ajustes.</p>
+  <div class="tabla" tabindex="0"><table>
+    <thead><tr><th>Versión</th><th>Fecha</th><th>Niri</th><th>XFCE</th></tr></thead>
+    <tbody>{{anteriores}}</tbody>
+  </table></div>
+</section>

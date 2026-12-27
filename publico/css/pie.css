@@ -1,0 +1,15 @@
+/* Pie de chocolate: donaciones y comunidad. */
+.borde{display:block;width:100%;height:clamp(2.5rem,6vw,5.5rem);fill:var(--chocolate);background:var(--pared)}
+.chocolate>.ancho{display:grid;grid-template-columns:7fr 4fr;gap:3rem 5rem;padding-block:3.5rem 4.5rem}
+.chocolate{color:#f5dcc4;background:var(--chocolate)}
+.apoyo{display:grid;gap:1.2rem}
+.chocolate h2,.chocolate .enlace{color:var(--crema)}
+.chocolate .boton{background:#f98a3c;color:#2e0800;border-color:transparent}
+.chocolate .boton:hover{background:#ffa866}
+.chocolate nav{display:grid;grid-template-columns:1fr 1fr;gap:.4rem 1.5rem;align-content:start}
+.chocolate nav a{padding:.45rem 0;text-decoration:none}
+.chocolate nav a:hover{text-decoration:underline}
+
+@media (max-width:860px){
+  .chocolate>.ancho{grid-template-columns:minmax(0,1fr)}
+}
