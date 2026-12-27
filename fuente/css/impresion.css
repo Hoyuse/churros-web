@@ -1,0 +1,2 @@
+/* Al imprimir se quitan menú, pie y adornos. */
+.barra,.chocolate,.wiki aside,.orden button,.repisa{display:none}

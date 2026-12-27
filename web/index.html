@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es" data-raiz="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChurrOS: Linux colombiano ligero para todos</title>
+<meta name="description" content="ChurrOS es una distribución Linux colombiana, basada en Arch y pensada para equipos con pocos recursos. Descarga la versión 1.6 con Niri o XFCE.">
+
+<link rel="canonical" href="https://www.churroslinux.org/">
+<meta property="og:title" content="ChurrOS: Linux colombiano ligero para todos">
+<meta property="og:description" content="ChurrOS es una distribución Linux colombiana, basada en Arch y pensada para equipos con pocos recursos. Descarga la versión 1.6 con Niri o XFCE.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:url" content="https://www.churroslinux.org/">
+<meta property="og:image" content="https://www.churroslinux.org/img/churro.jpeg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="El conejo de ChurrOS comiendo un churro con chocolate">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fef5d6">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="Blog de ChurrOS" href="feed.xml">
+<script src="js/tema-inicial.js"></script>
+<link rel="stylesheet" href="css/base.css?v=5dddd62a">
+<link rel="stylesheet" href="css/componentes.css?v=5dddd62a">
+<link rel="stylesheet" href="css/cabecera.css?v=5dddd62a">
+<link rel="stylesheet" href="css/pie.css?v=5dddd62a">
+<link rel="stylesheet" href="css/portada.css?v=5dddd62a">
+<link rel="stylesheet" href="css/descargas.css?v=5dddd62a">
+<link rel="stylesheet" href="css/impresion.css?v=5dddd62a" media="print">
+</head>
+<body class="portada">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+  <a class="marca" href="index.html" aria-label="ChurrOS, inicio"><img src="img/logo.webp" width="44" height="44" alt="">ChurrOS</a>
+  <nav aria-label="Principal"><a href="download.html">Descargar</a><a href="wiki.html">Wiki</a><a href="blog.html">Blog</a><a href="about.html">Equipo</a><a href="index.html#preguntas">Preguntas</a></nav>
+  <button class="luz" type="button" aria-pressed="false" aria-label="Modo oscuro" title="Modo oscuro">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.800c.7.5 1.100 1.300 1.100 2.200h5c0-.9.4-1.700 1.100-2.200A6 6 0 0 0 12 3Z"/></svg>
+  </button>
+</header>
+<main id="contenido">
+<section class="escena">
+  <picture>
+    <source media="(max-width: 860px)" srcset="img/conejo-movil.webp" width="760" height="680">
+    <img src="img/conejo.webp" width="1600" height="900" fetchpriority="high" alt="El conejo de ChurrOS, sentado a la mesa, muerde un churro bañado en chocolate">
+  </picture>
+  <div class="titular">
+    <h1>Linux ligero, con sabor colombiano</h1>
+    <p>ChurrOS le da otra vida a ese computador que ya iba lento. Está basado en Arch Linux y trae un escritorio completo, listo para usar.</p>
+    <div class="acciones">
+      <a class="boton" href="#ediciones">Descargar ChurrOS 1.6</a>
+      <a class="enlace" href="#instalar">Probarlo sin instalar</a>
+    </div>
+  </div>
+</section>
+<section class="mesa" id="ediciones">
+  <div class="ancho">
+    <h2>Elige tu escritorio</h2>
+    <p class="entrada">El sistema por debajo es el mismo. Cambia la forma de manejar las ventanas. Si dudas, empieza con XFCE.</p>
+    <div class="ediciones"><article>
+  <img src="img/xfce.webp" width="940" height="476" loading="lazy" alt="Escritorio XFCE de ChurrOS con un panel y una terminal abierta">
+  <h3>XFCE</h3>
+  <p>El escritorio de toda la vida: panel, menú de aplicaciones y ventanas que mueves con el ratón. Te va a resultar familiar si vienes de Windows.</p>
+  <a class="boton" href="https://download.churroslinux.org/ChurrOS-1.6-xfce-x86_64.iso">Descargar XFCE</a>
+  <small>ISO de 2,65 GB para equipos de 64 bits (x86_64)</small>
+</article><article>
+  <img src="img/niri.webp" width="1280" height="720" loading="lazy" alt="Escritorio Niri de ChurrOS con una terminal a pantalla completa">
+  <h3>Niri</h3>
+  <p>Las ventanas se acomodan solas en columnas y te mueves entre ellas con el teclado. Funciona sobre Wayland y es para quien no quiere soltar las teclas.</p>
+  <a class="boton" href="https://download.churroslinux.org/ChurrOS-1.6-niri-x86_64.iso">Descargar Niri</a>
+  <small>ISO de 2,83 GB para equipos de 64 bits (x86_64)</small>
+</article></div>
+    <dl class="requisitos">
+  <div><dt>Memoria</dt><dd>2 GB de RAM, mejor 4 GB</dd></div>
+  <div><dt>Disco</dt><dd>20 GB libres</dd></div>
+  <div><dt>Para instalar</dt><dd>Una USB de 8 GB</dd></div>
+  <div><dt>Precio</dt><dd>Gratis, código abierto</dd></div>
+</dl>
+  </div>
+</section>
+<section class="ancho instalar" id="instalar">
+  <div class="intro">
+    <h2>De la USB al escritorio</h2>
+    <p>Puedes usar ChurrOS desde la USB sin tocar tu disco. Instálalo solo si te convence.</p>
+    <p><a href="wiki.html">Ver la guía completa en la wiki</a></p>
+  </div>
+  <ol>
+    <li>
+      <h3>Comprueba la descarga</h3>
+      <p>Guarda <a href="https://download.churroslinux.org/SHA256SUMS-1.6">SHA256SUMS-1.6</a> junto a la ISO y ejecuta esto en Linux. Al lado de tu ISO debe decir «OK» o «La suma coincide».</p>
+      <div class="orden"><code>sha256sum -c SHA256SUMS-1.6 --ignore-missing</code><button type="button" data-copiar>Copiar</button></div>
+<details>
+  <summary>Comprobarla en Windows o verificar la firma</summary>
+  <p>En PowerShell, desde la carpeta de la ISO, calcula la suma y compárala con la del archivo:</p>
+  <div class="orden"><code>Get-FileHash ChurrOS-1.6-*.iso -Algorithm SHA256</code><button type="button" data-copiar>Copiar</button></div>
+  <p>Para confirmar que las sumas las publicó ChurrOS, descarga también <a href="https://download.churroslinux.org/SHA256SUMS-1.6.minisig">la firma</a> y usa minisign:</p>
+  <div class="orden"><code>minisign -Vm SHA256SUMS-1.6 -P RWT+ogBkrQbs+jBYJykpZ2DuSFgh9nSHdS6KmnUU+wFQUQsotjpGfzYH</code><button type="button" data-copiar>Copiar</button></div>
+</details>
+    </li>
+    <li>
+      <h3>Graba la USB</h3>
+      <p>Usa un programa para grabar imágenes, como Rufus o balenaEtcher. Se borra todo lo que haya en la memoria.</p>
+    </li>
+    <li>
+      <h3>Arranca y pruébalo</h3>
+      <p>Enciende el equipo desde la USB. Revisa que funcionen el wifi, el sonido y la pantalla. Al apagar no queda rastro.</p>
+    </li>
+    <li>
+      <h3>Instálalo si te gustó</h3>
+      <p>Haz una copia de tus archivos y abre «Install ChurrOS». El instalador te guía paso a paso y no necesita internet.</p>
+    </li>
+  </ol>
+</section>
+<section class="ancho dentro">
+  <h2>Lo que viene adentro</h2>
+  <dl>
+    <div><dt>Arch Linux de base</dt><dd>El sistema se actualiza de forma continua: no hay que reinstalar para pasar a la siguiente versión.</dd></div>
+    <div><dt>Marcha atrás</dt><dd>En discos Btrfs se guarda una copia del sistema antes de instalar o actualizar paquetes. Si algo se daña, la restauras desde la USB.</dd></div>
+    <div><dt>Aplicaciones propias</dt><dd>Bienvenida, ajustes, centro de control y un recorrido inicial para escoger tus programas. Están escritas en Rust.</dd></div>
+    <div><dt>Hecho en comunidad</dt><dd>Lo arma un equipo latinoamericano y el código es libre, con licencia GPL 3.0. <a href="about.html#team">Conoce al equipo</a></dd></div>
+  </dl>
+</section>
+<section class="ancho preguntas" id="preguntas">
+  <h2>Preguntas frecuentes</h2>
+  <div>
+    <details><summary>¿Sirve para mi computador viejo?</summary><p>Necesitas un procesador de 64 bits y, como mínimo, 2 GB de RAM. El wifi, el sonido y los gráficos dependen de cada equipo, así que pruébalo primero desde la USB.</p></details>
+    <details><summary>¿Voy a perder mis archivos?</summary><p>Mientras lo pruebes desde la USB, no. Al instalarlo, el instalador puede borrar el disco o la partición que elijas. Haz una copia antes y lee el resumen final con calma.</p></details>
+    <details><summary>Nunca he usado Linux. ¿Es para mí?</summary><p>Empieza con la edición XFCE, que se maneja con menús y ventanas. Si te atascas, pregunta en <a href="https://discord.gg/4nAJbbzvd">Discord</a>.</p></details>
+    <details><summary>¿Cómo puedo colaborar?</summary><p>Reporta errores o propón ideas en <a href="https://github.com/ChurrOS-GNU-Linux/ChurrOS/issues">GitHub</a>, mejora la wiki o cuéntanos cómo le fue a tu equipo. Para unirte al equipo, escríbenos por <a href="https://www.tiktok.com/@churros7831">TikTok</a>.</p></details>
+  </div>
+</section>
+
+</main>
+<footer class="chocolate">
+  <svg class="borde" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90V52C40 20 105 22 138 50C170 8 262 4 300 44C338 24 392 28 416 56C470 14 566 18 604 54C640 34 690 36 716 60C752 10 862 2 906 46C948 26 1004 30 1030 58C1076 18 1160 14 1200 48C1244 26 1300 30 1326 56C1360 32 1410 32 1440 48V90Z"/></svg>
+  <div class="ancho">
+    <div class="apoyo">
+      <h2>Invítanos un churro</h2>
+      <p>ChurrOS es gratis e independiente. Las donaciones pagan los servidores, las descargas y equipos para hacer pruebas.</p>
+      <div class="acciones">
+        <a class="boton" href="https://ko-fi.com/hoyuse">Donar en Ko-fi</a>
+        <a class="enlace" href="nequi.html">Nequi</a>
+        <a class="enlace" href="paypal.html">PayPal</a>
+      </div>
+    </div>
+    <nav aria-label="Comunidad">
+      <a href="https://discord.gg/4nAJbbzvd">Discord</a>
+      <a href="https://github.com/ChurrOS-GNU-Linux/ChurrOS">GitHub</a>
+      <a href="https://www.tiktok.com/@churros7831">TikTok</a>
+      <a href="https://distrowatch.com/table.php?distribution=churros">DistroWatch</a>
+      <a href="about.html">Acerca de</a>
+      <a href="download.html#anteriores">Versiones anteriores</a>
+    </nav>
+  </div>
+</footer>
+<script src="js/tema.js?v=5dddd62a" defer></script>
+<script src="js/copiar.js?v=5dddd62a" defer></script>
+</body>
+</html>

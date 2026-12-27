@@ -1,0 +1,17 @@
+/* Título de las páginas interiores y repisa con los churros. */
+.cabecera{padding-top:2rem}
+.cabecera .ancho{position:relative;z-index:1;display:grid;gap:.9rem}
+.cabecera p{font-size:1.25rem;max-width:44ch}
+.repisa{position:relative;height:180px;margin-top:-4.5rem;isolation:isolate;border-bottom:3px solid var(--tinta);background:linear-gradient(#fef5d6 0 53%,#4b1a0e 53% calc(53% + 2px),#fccfae calc(53% + 2px))}
+.repisa.sigue{border-bottom:0}
+.repisa img{position:absolute;right:max(1.5rem,(100% - 72rem)/2);bottom:0;height:100%;width:auto;mask-image:linear-gradient(transparent,#000 25%),linear-gradient(to left,transparent,#000 20%);mask-composite:intersect}
+.repisa::after{content:"";position:absolute;inset:0;background:var(--noche);mix-blend-mode:multiply}
+.dark .repisa::after{background:radial-gradient(ellipse 20rem 5.6rem at calc(100% - max(1.5rem,(100% - 72rem)/2) - 8rem) 50%,#e8c39a,#a57f78 45%,#4a355000) var(--noche)}
+.repisa.sigue+.mesa{padding-top:2.5rem}
+.bloque{padding-top:5rem}
+.aire{height:4rem}
+
+@media (max-width:860px){
+  .repisa{height:140px;margin-top:-1rem}
+  .bloque{padding-top:3.5rem}
+}

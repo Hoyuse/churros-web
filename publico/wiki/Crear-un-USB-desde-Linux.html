@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es" data-raiz="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crear un USB desde Linux | Wiki de ChurrOS</title>
+<meta name="description" content="Escribir una ISO borra el contenido del dispositivo elegido. Haz una copia de seguridad del USB y comprueba dos veces su nombre; confundirlo con el disco…">
+
+<link rel="canonical" href="https://www.churroslinux.org/wiki/Crear-un-USB-desde-Linux.html">
+<meta property="og:title" content="Crear un USB desde Linux | Wiki de ChurrOS">
+<meta property="og:description" content="Escribir una ISO borra el contenido del dispositivo elegido. Haz una copia de seguridad del USB y comprueba dos veces su nombre; confundirlo con el disco…">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:url" content="https://www.churroslinux.org/wiki/Crear-un-USB-desde-Linux.html">
+<meta property="og:image" content="https://www.churroslinux.org/img/churro.jpeg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="El conejo de ChurrOS comiendo un churro con chocolate">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fef5d6">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="alternate" type="application/atom+xml" title="Blog de ChurrOS" href="/feed.xml">
+<link rel="preload" href="/fonts/bagel.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/js/tema-inicial.js"></script>
+<link rel="stylesheet" href="/css/base.css?v=5dddd62a">
+<link rel="stylesheet" href="/css/componentes.css?v=5dddd62a">
+<link rel="stylesheet" href="/css/cabecera.css?v=5dddd62a">
+<link rel="stylesheet" href="/css/pie.css?v=5dddd62a">
+<link rel="stylesheet" href="/css/prosa.css?v=5dddd62a">
+<link rel="stylesheet" href="/css/wiki.css?v=5dddd62a">
+<link rel="stylesheet" href="/css/impresion.css?v=5dddd62a" media="print">
+</head>
+<body class="interior">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+  <a class="marca" href="/" aria-label="ChurrOS, inicio"><img src="/img/logo.webp" width="44" height="44" alt="">ChurrOS</a>
+  <nav aria-label="Principal"><a href="/download.html">Descargar</a><a href="/wiki.html" aria-current=page>Wiki</a><a href="/blog.html">Blog</a><a href="/about.html">Equipo</a><a href="/#preguntas">Preguntas</a></nav>
+  <button class="luz" type="button" aria-pressed="false" aria-label="Modo oscuro" title="Modo oscuro">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.800c.7.5 1.100 1.300 1.100 2.200h5c0-.9.4-1.700 1.100-2.200A6 6 0 0 0 12 3Z"/></svg>
+  </button>
+</header>
+<main id="contenido">
+<div class="ancho wiki">
+  <aside><nav aria-label="Artículos de la wiki"><a class="enlace" href="/wiki.html">Buscar en la wiki</a><details><summary>Conocer ChurrOS</summary><ul><li><a href="/wiki/Que-es-ChurrOS.html">Qué es ChurrOS</a></li><li><a href="/wiki/Filosofia-y-principios.html">Filosofía y principios</a></li><li><a href="/wiki/ChurrOS-1.4-alcance-estable.html">ChurrOS 1.4: alcance estable</a></li><li><a href="/wiki/Elegir-entre-Niri-y-XFCE.html">Elegir entre Niri y XFCE</a></li><li><a href="/wiki/Requisitos-del-sistema.html">Requisitos del sistema</a></li><li><a href="/wiki/Compatibilidad-de-hardware.html">Compatibilidad de hardware</a></li></ul></details><details open><summary>Descargar y probar</summary><ul><li><a href="/wiki/Descargar-ChurrOS.html">Descargar ChurrOS</a></li><li><a href="/wiki/Verificar-la-ISO-con-SHA-256.html">Verificar la ISO con SHA-256</a></li><li><a href="/wiki/Crear-un-USB-desde-Linux.html" aria-current=page>Crear un USB desde Linux</a></li><li><a href="/wiki/Crear-un-USB-desde-Windows.html">Crear un USB desde Windows</a></li><li><a href="/wiki/Crear-un-USB-desde-macOS.html">Crear un USB desde macOS</a></li><li><a href="/wiki/Probar-la-sesion-Live.html">Probar la sesión Live</a></li><li><a href="/wiki/UEFI-BIOS-y-Secure-Boot.html">UEFI, BIOS y Secure Boot</a></li></ul></details><details><summary>Instalar</summary><ul><li><a href="/wiki/Preparar-el-equipo-y-las-copias-de-seguridad.html">Preparar el equipo y las copias de seguridad</a></li><li><a href="/wiki/Instalar-ChurrOS-paso-a-paso.html">Instalar ChurrOS paso a paso</a></li><li><a href="/wiki/Particionado-automatico.html">Particionado automático</a></li><li><a href="/wiki/Particionado-manual-y-arranque-dual.html">Particionado manual y arranque dual</a></li><li><a href="/wiki/Cifrado-y-Btrfs.html">Cifrado y Btrfs</a></li><li><a href="/wiki/Despues-de-instalar.html">Después de instalar</a></li></ul></details><details><summary>Primeros pasos</summary><ul><li><a href="/wiki/Recorrido-inicial.html">Recorrido inicial</a></li><li><a href="/wiki/Conectarse-a-Internet-y-Bluetooth.html">Conectarse a Internet y Bluetooth</a></li><li><a href="/wiki/Actualizar-el-sistema.html">Actualizar el sistema</a></li><li><a href="/wiki/Instalar-y-eliminar-aplicaciones.html">Instalar y eliminar aplicaciones</a></li><li><a href="/wiki/Flatpak-repositorios-oficiales-y-AUR.html">Flatpak, repositorios oficiales y AUR</a></li><li><a href="/wiki/Usuarios-idioma-fecha-y-energia.html">Usuarios, idioma, fecha y energía</a></li><li><a href="/wiki/Copias-de-seguridad-y-snapshots.html">Copias de seguridad y snapshots</a></li></ul></details><details><summary>Escritorios</summary><ul><li><a href="/wiki/Guia-de-Niri.html">Guía de Niri</a></li><li><a href="/wiki/Atajos-de-Niri.html">Atajos de Niri</a></li><li><a href="/wiki/Noctalia-lanzador-y-controles-rapidos.html">Noctalia, lanzador y controles rápidos</a></li><li><a href="/wiki/Personalizar-Niri.html">Personalizar Niri</a></li><li><a href="/wiki/Guia-de-XFCE.html">Guía de XFCE</a></li><li><a href="/wiki/Personalizar-XFCE.html">Personalizar XFCE</a></li><li><a href="/wiki/Aplicaciones-propias-de-ChurrOS.html">Aplicaciones propias de ChurrOS</a></li></ul></details><details><summary>Administración</summary><ul><li><a href="/wiki/Pacman-y-mantenimiento-seguro.html">Pacman y mantenimiento seguro</a></li><li><a href="/wiki/Servicios-y-registros-del-sistema.html">Servicios y registros del sistema</a></li><li><a href="/wiki/Discos-espacio-y-archivos.html">Discos, espacio y archivos</a></li><li><a href="/wiki/Impresoras-y-perifericos.html">Impresoras y periféricos</a></li><li><a href="/wiki/Seguridad-basica.html">Seguridad básica</a></li><li><a href="/wiki/Rollback-con-Btrfs.html">Rollback con Btrfs</a></li></ul></details><details><summary>Resolver problemas</summary><ul><li><a href="/wiki/Diagnostico-rapido.html">Diagnóstico rápido</a></li><li><a href="/wiki/El-USB-o-el-instalador-no-arranca.html">El USB o el instalador no arranca</a></li><li><a href="/wiki/El-sistema-instalado-no-arranca.html">El sistema instalado no arranca</a></li><li><a href="/wiki/Pantalla-NVIDIA-y-graficos.html">Pantalla, NVIDIA y gráficos</a></li><li><a href="/wiki/Wi-Fi-Ethernet-y-DNS.html">Wi-Fi, Ethernet y DNS</a></li><li><a href="/wiki/Audio-y-Bluetooth.html">Audio y Bluetooth</a></li><li><a href="/wiki/Actualizaciones-y-paquetes-rotos.html">Actualizaciones y paquetes rotos</a></li><li><a href="/wiki/Recuperacion-desde-la-ISO-Live.html">Recuperación desde la ISO Live</a></li><li><a href="/wiki/Como-pedir-ayuda-con-buenos-datos.html">Cómo pedir ayuda con buenos datos</a></li></ul></details><details><summary>Comunidad y referencia</summary><ul><li><a href="/wiki/Preguntas-frecuentes.html">Preguntas frecuentes</a></li><li><a href="/wiki/Glosario.html">Glosario</a></li><li><a href="/wiki/Comandos-utiles.html">Comandos útiles</a></li><li><a href="/wiki/Comunidad-y-soporte.html">Comunidad y soporte</a></li><li><a href="/wiki/Reportar-errores.html">Reportar errores</a></li><li><a href="/wiki/Contribuir-a-ChurrOS.html">Contribuir a ChurrOS</a></li><li><a href="/wiki/Editar-esta-wiki.html">Editar esta wiki</a></li><li><a href="/wiki/Licencias-y-creditos.html">Licencias y créditos</a></li></ul></details></nav></aside>
+  <article class="prosa">
+    <p class="ruta"><a href="/wiki.html">Wiki</a> / <a href="/wiki.html#descargar-y-probar">Descargar y probar</a></p>
+    <h1>Crear un USB desde Linux</h1>
+    <p class="dato">Nivel intermedio, 12 minutos de lectura</p>
+    <p>Escribir una ISO borra el contenido del dispositivo elegido. Haz una <strong>copia de seguridad</strong> del USB y comprueba dos veces su nombre; confundirlo con el disco interno destruye datos sin posibilidad sencilla de recuperación.</p>
+<h2 id="identificar-y-verificar-el-usb">Identificar y verificar el USB</h2>
+<p>Conecta el dispositivo y ejecuta <code>lsblk -o NAME,SIZE,MODEL,TRAN,MOUNTPOINTS</code>. Verifica tamaño, modelo y que <code>TRAN</code> indique <code>usb</code>. Desmonta sus particiones desde el gestor de archivos o con <code>sudo umount /dev/sdX*</code>, sustituyendo <code>sdX</code> solo después de comprobarlo.</p>
+<h2 id="escribir-la-imagen">Escribir la imagen</h2>
+<p>Una opción gráfica segura es Fedora Media Writer o balenaEtcher. Desde terminal puedes usar:</p>
+<div class="orden"><pre><code class="language-bash">sudo dd if=ChurrOS-1.4.iso of=/dev/sdX bs=4M status=progress oflag=sync
+sync
+</code></pre><button type="button" data-copiar>Copiar</button></div>
+<p>El destino es el dispositivo completo, por ejemplo <code>/dev/sdb</code>, nunca una partición como <code>/dev/sdb1</code>. No copies literalmente <code>sdX</code>.</p>
+<h2 id="resultado-esperado-y-recuperacion">Resultado esperado y recuperación</h2>
+<p>El comando debe terminar sin errores y <code>sync</code> debe devolver el control. Expulsa el USB y vuelve a conectarlo; es normal que muestre varias particiones. Si algo sale mal, no escribas sobre el disco afectado: apaga el equipo y recupera la copia de seguridad desde otro medio. Si la ISO no arranca, verifica otra vez la suma y graba el USB de nuevo.</p>
+    <footer><h2>Sigue con</h2><ul><li><a href="/wiki/Probar-la-sesion-Live.html">Probar la sesión Live</a></li><li><a href="/wiki/UEFI-BIOS-y-Secure-Boot.html">UEFI, BIOS y Secure Boot</a></li></ul><p><a href="https://github.com/ChurrOS-GNU-Linux/ChurrOS/wiki/Crear-un-USB-desde-Linux/_edit">Corregir este artículo en GitHub</a></p></footer>
+  </article>
+</div>
+</main>
+<footer class="chocolate">
+  <svg class="borde" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90V52C40 20 105 22 138 50C170 8 262 4 300 44C338 24 392 28 416 56C470 14 566 18 604 54C640 34 690 36 716 60C752 10 862 2 906 46C948 26 1004 30 1030 58C1076 18 1160 14 1200 48C1244 26 1300 30 1326 56C1360 32 1410 32 1440 48V90Z"/></svg>
+  <div class="ancho">
+    <div class="apoyo">
+      <h2>Invítanos un churro</h2>
+      <p>ChurrOS es gratis e independiente. Las donaciones pagan los servidores, las descargas y equipos para hacer pruebas.</p>
+      <div class="acciones">
+        <a class="boton" href="https://ko-fi.com/hoyuse">Donar en Ko-fi</a>
+        <a class="enlace" href="/nequi.html">Nequi</a>
+        <a class="enlace" href="/paypal.html">PayPal</a>
+      </div>
+    </div>
+    <nav aria-label="Comunidad">
+      <a href="https://discord.gg/4nAJbbzvd">Discord</a>
+      <a href="https://github.com/ChurrOS-GNU-Linux/ChurrOS">GitHub</a>
+      <a href="https://www.tiktok.com/@churros7831">TikTok</a>
+      <a href="https://distrowatch.com/table.php?distribution=churros">DistroWatch</a>
+      <a href="/about.html">Acerca de</a>
+      <a href="/download.html#anteriores">Versiones anteriores</a>
+    </nav>
+  </div>
+</footer>
+<script src="/js/tema.js?v=5dddd62a" defer></script>
+<script src="/js/copiar.js?v=5dddd62a" defer></script>
+</body>
+</html>

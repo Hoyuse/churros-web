@@ -1,0 +1,22 @@
+/* Tarjetas de XFCE y Niri, requisitos, comprobación de la ISO y versiones anteriores. */
+.ediciones{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;margin-top:2.75rem}
+.ediciones article{display:grid;grid-template-rows:auto auto 1fr auto auto;justify-items:start;gap:.8rem}
+.ediciones img{display:block;width:100%;height:auto;aspect-ratio:940/476;object-fit:cover;object-position:top;border:3px solid var(--chocolate);border-radius:10px;margin-bottom:.6rem}
+.ediciones h3{font-size:2.1rem}
+.ediciones .boton{margin-top:.5rem}
+.requisitos{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:1.25rem 2rem;margin:3.5rem 0 0;padding-top:1.75rem;border-top:3px solid var(--tinta)}
+.instalar{display:grid;grid-template-columns:5fr 7fr;gap:3rem 5rem;padding-block:6.5rem}
+.intro{display:grid;gap:1.1rem;align-content:start}
+.pasos{display:grid;grid-template-columns:minmax(0,1fr);gap:.8rem;align-content:start}
+.pasos details p{margin-top:.7rem}
+.anteriores{padding-bottom:5rem}
+.anteriores h2{margin-bottom:.8rem}
+.anteriores td{white-space:nowrap}
+.anteriores td span:not(.oculto){margin-left:.5rem}
+
+@media (max-width:860px){
+  .ediciones,.instalar{grid-template-columns:minmax(0,1fr)}
+  .instalar{padding-bottom:4rem}
+  .instalar{padding-top:4rem}
+  .requisitos{grid-template-columns:1fr 1fr;justify-content:stretch}
+}

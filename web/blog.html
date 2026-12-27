@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es" data-raiz="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog de ChurrOS</title>
+<meta name="description" content="Novedades y lanzamientos de ChurrOS, la distribución Linux colombiana.">
+
+<link rel="canonical" href="https://www.churroslinux.org/blog.html">
+<meta property="og:title" content="Blog de ChurrOS">
+<meta property="og:description" content="Novedades y lanzamientos de ChurrOS, la distribución Linux colombiana.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:url" content="https://www.churroslinux.org/blog.html">
+<meta property="og:image" content="https://www.churroslinux.org/img/churro.jpeg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="El conejo de ChurrOS comiendo un churro con chocolate">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fef5d6">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="Blog de ChurrOS" href="feed.xml">
+<script src="js/tema-inicial.js"></script>
+<link rel="stylesheet" href="css/base.css?v=5dddd62a">
+<link rel="stylesheet" href="css/componentes.css?v=5dddd62a">
+<link rel="stylesheet" href="css/cabecera.css?v=5dddd62a">
+<link rel="stylesheet" href="css/pie.css?v=5dddd62a">
+<link rel="stylesheet" href="css/interior.css?v=5dddd62a">
+<link rel="stylesheet" href="css/prosa.css?v=5dddd62a">
+<link rel="stylesheet" href="css/blog.css?v=5dddd62a">
+<link rel="stylesheet" href="css/impresion.css?v=5dddd62a" media="print">
+</head>
+<body class="interior">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+  <a class="marca" href="index.html" aria-label="ChurrOS, inicio"><img src="img/logo.webp" width="44" height="44" alt="">ChurrOS</a>
+  <nav aria-label="Principal"><a href="download.html">Descargar</a><a href="wiki.html">Wiki</a><a href="blog.html" aria-current=page>Blog</a><a href="about.html">Equipo</a><a href="index.html#preguntas">Preguntas</a></nav>
+  <button class="luz" type="button" aria-pressed="false" aria-label="Modo oscuro" title="Modo oscuro">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.800c.7.5 1.100 1.300 1.100 2.200h5c0-.9.4-1.700 1.100-2.200A6 6 0 0 0 12 3Z"/></svg>
+  </button>
+</header>
+<main id="contenido">
+<section class="cabecera"><div class="ancho"><h1>Blog</h1><p>Qué trae cada versión, contado sin jerga. También por <a href="feed.xml">RSS</a>.</p></div><div class="repisa"><img src="img/churros.webp" width="330" height="260" alt=""></div></section>
+<div class="ancho blog prosa"><article id="churros-1-6"><time datetime="2026-12-02">2 de diciembre de 2026</time><div><h2><a href="#churros-1-6">ChurrOS 1.6: copias más útiles y descargas firmadas</a></h2><p>Esta versión mejora las copias de seguridad del sistema y es la primera con las sumas de las ISO firmadas.</p>
+<ul>
+<li><strong>Copia «recién instalado».</strong> El instalador guarda una copia del sistema nada más terminar, para que siempre puedas volver al punto de partida.</li>
+<li><strong>Restaura con o sin tus archivos.</strong> Al volver atrás eliges si tu carpeta personal también regresa o se queda como está.</li>
+<li><strong>Espacio a la vista.</strong> Ajustes muestra cuánto ocupan las copias y explica mejor los errores.</li>
+<li><strong>Menos avisos falsos.</strong> Si la comprobación de la USB falla, el instalador la repite antes de dar la imagen por dañada.</li>
+<li><strong>Sumas firmadas.</strong> Puedes confirmar que tu ISO la publicó ChurrOS. Cada una incluye además su lista de paquetes.</li>
+</ul>
+<p>Si ya tienes ChurrOS 1.5 o posterior, actualiza desde <strong>Ajustes &gt; Actualizaciones</strong>. <a href="https://github.com/ChurrOS-GNU-Linux/ChurrOS/releases/tag/v1.6">Notas completas en GitHub</a></p></div></article><article id="churros-1-5-7"><time datetime="2026-11-26">26 de noviembre de 2026</time><div><h2><a href="#churros-1-5-7">ChurrOS 1.5.7: volver atrás desde la USB</a></h2><p>Las actualizaciones son más seguras y recuperar el sistema ya no exige saberse los comandos.</p>
+<ul>
+<li><strong>Restauración guiada.</strong> Arranca la USB, abre una terminal y ejecuta <code>sudo churros-snapshot restore</code>. Te muestra las copias con su fecha y no toca nada hasta que escribes <code>RESTAURAR</code>.</li>
+<li><strong>Tus copias manuales se conservan.</strong> La limpieza automática solo borra las automáticas.</li>
+<li><strong>Panel táctil.</strong> Los ajustes y la velocidad del puntero ya se aplican en Niri.</li>
+<li><strong>Modo avión.</strong> Si el wifi está bloqueado por una tecla o por la BIOS, Ajustes lo dice y explica cómo quitarlo.</li>
+<li><strong>Gráficos.</strong> Se suman controladores Vulkan para Intel, AMD y NVIDIA (Nouveau), y aceleración de video en Intel.</li>
+</ul>
+<p><a href="https://github.com/ChurrOS-GNU-Linux/ChurrOS/releases/tag/v1.5.7">Notas completas en GitHub</a></p></div></article><article id="churros-1-4"><time datetime="2026-10-26">26 de octubre de 2026</time><div><h2><a href="#churros-1-4">ChurrOS 1.4: instala tus programas sin ventanas de por medio</a></h2><p>El recorrido inicial ahora descarga e instala las aplicaciones en segundo plano, con una barra de progreso para cada una y sin pedirte la contraseña una y otra vez.</p>
+<p><a href="https://github.com/ChurrOS-GNU-Linux/ChurrOS/releases/tag/v1.4">Notas completas en GitHub</a></p></div></article><article id="churros-1-0"><time datetime="2026-08-24">24 de agosto de 2026</time><div><h2><a href="#churros-1-0">ChurrOS 1.0</a></h2><p>Llega la primera versión 1.0, con mejoras de rendimiento y estabilidad para equipos con pocos recursos. Trae copias del sistema antes de cada actualización, restauración desde la USB y un actualizador propio.</p>
+<p><a href="https://github.com/ChurrOS-GNU-Linux/ChurrOS/releases/tag/v1.0">Notas completas en GitHub</a></p></div></article><article id="churros-0-7"><time datetime="2026-08-18">18 de agosto de 2026</time><div><h2><a href="#churros-0-7">ChurrOS 0.7</a></h2><p>El modo totalmente transparente da paso a uno semitransparente, más fácil de leer. También hay mejoras de rendimiento.</p></div></article><article id="churros-0-6"><time datetime="2026-08-14">14 de agosto de 2026</time><div><h2><a href="#churros-0-6">ChurrOS 0.6</a></h2><p>Mejoras de rendimiento y estabilidad, y ajustes visuales para una experiencia más fluida. <a href="https://github.com/ChurrOS-GNU-Linux/ChurrOS/releases/tag/v0.6">Notas completas en GitHub</a></p></div></article><article id="churros-0-4"><time datetime="2026-08-10">10 de agosto de 2026</time><div><h2><a href="#churros-0-4">ChurrOS 0.4</a></h2><p>Corrige la pantalla negra que aparecía al ejecutar ChurrOS en máquinas virtuales.</p></div></article><article id="pantalla-negra"><time datetime="2026-07-24">24 de julio de 2026</time><div><h2><a href="#pantalla-negra">Arreglo de la pantalla negra en máquinas virtuales</a></h2><p>Se corrigió la pantalla negra que aparecía al intentar ejecutar ChurrOS en una máquina virtual.</p></div></article><article id="lanzamiento"><time datetime="2026-07-22">22 de julio de 2026</time><div><h2><a href="#lanzamiento">Nace ChurrOS</a></h2><p>ChurrOS Linux se publica por primera vez.</p></div></article></div>
+
+</main>
+<footer class="chocolate">
+  <svg class="borde" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90V52C40 20 105 22 138 50C170 8 262 4 300 44C338 24 392 28 416 56C470 14 566 18 604 54C640 34 690 36 716 60C752 10 862 2 906 46C948 26 1004 30 1030 58C1076 18 1160 14 1200 48C1244 26 1300 30 1326 56C1360 32 1410 32 1440 48V90Z"/></svg>
+  <div class="ancho">
+    <div class="apoyo">
+      <h2>Invítanos un churro</h2>
+      <p>ChurrOS es gratis e independiente. Las donaciones pagan los servidores, las descargas y equipos para hacer pruebas.</p>
+      <div class="acciones">
+        <a class="boton" href="https://ko-fi.com/hoyuse">Donar en Ko-fi</a>
+        <a class="enlace" href="nequi.html">Nequi</a>
+        <a class="enlace" href="paypal.html">PayPal</a>
+      </div>
+    </div>
+    <nav aria-label="Comunidad">
+      <a href="https://discord.gg/4nAJbbzvd">Discord</a>
+      <a href="https://github.com/ChurrOS-GNU-Linux/ChurrOS">GitHub</a>
+      <a href="https://www.tiktok.com/@churros7831">TikTok</a>
+      <a href="https://distrowatch.com/table.php?distribution=churros">DistroWatch</a>
+      <a href="about.html">Acerca de</a>
+      <a href="download.html#anteriores">Versiones anteriores</a>
+    </nav>
+  </div>
+</footer>
+<script src="js/tema.js?v=5dddd62a" defer></script>
+<script src="js/copiar.js?v=5dddd62a" defer></script>
+</body>
+</html>

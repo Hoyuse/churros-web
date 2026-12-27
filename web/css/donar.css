@@ -1,0 +1,13 @@
+/* Páginas de Nequi y PayPal. */
+.donar{display:grid;grid-template-columns:5fr 6fr;gap:3rem 5rem;padding-block:4rem 3rem}
+.donar figure{margin:0;display:grid;gap:1.2rem;align-content:start}
+.donar figure img{width:100%;max-width:26rem;height:auto;background:#fff;border:3px solid var(--chocolate);border-radius:10px}
+.donar h2{margin-bottom:2rem}
+.donar ol{margin-bottom:2rem;gap:1.8rem}
+.donar details{border-top:2px solid color-mix(in srgb,var(--tinta),transparent 70%)}
+.donar summary{padding:.9rem 0}
+.donar details p{padding-bottom:1rem}
+
+@media (max-width:860px){
+  .donar{grid-template-columns:minmax(0,1fr)}
+}

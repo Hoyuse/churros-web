@@ -1,0 +1,17 @@
+/* Gráfico de visitas en DistroWatch. */
+.grafico{margin:2.5rem 0 1.5rem}
+.grafico figcaption{font-weight:700;color:var(--tinta);margin-bottom:1.5rem}
+.trazo{position:relative;height:16rem;margin:0 1rem 3rem 2.5rem;touch-action:pan-y}
+.trazo svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.trazo polyline{fill:none;stroke:var(--accion);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.trazo polygon{fill:var(--accion);opacity:.1}
+.trazo i{position:absolute;left:0;right:0;height:1px;background:color-mix(in srgb,var(--tinta),transparent 82%)}
+.trazo i.base{background:color-mix(in srgb,var(--tinta),transparent 45%)}
+.punto{position:absolute;width:10px;height:10px;margin:-7px;box-sizing:content-box;border:2px solid var(--mesa);border-radius:50%;background:var(--accion)}
+.ty,.tx{position:absolute;font-size:1rem;line-height:1}
+.ty{right:calc(100% + .6rem);transform:translateY(-50%)}
+.tx{top:calc(100% + .7rem);transform:translateX(-50%)}
+.mira{position:absolute;top:0;bottom:0;width:1px;background:var(--tinta)}
+.globo{position:absolute;top:-.5rem;z-index:1;background:var(--chocolate);color:#fef5d6;padding:.5rem .8rem;border-radius:8px;font-size:1rem;line-height:1.4;white-space:nowrap;pointer-events:none}
+.globo strong{display:block;font-size:1.15rem}
+.alta{max-height:20rem;overflow:auto}

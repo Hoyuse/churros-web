@@ -1,0 +1,11 @@
+/* Buscador de la wiki. */
+.buscador{position:relative;display:grid;gap:.6rem;max-width:44rem}
+.buscador label{font-weight:700;color:var(--tinta)}
+.buscador input{font:1.25rem Atkinson,sans-serif;color:var(--tinta);background:color-mix(in srgb,var(--pared),#fff 60%);border:3px solid var(--tinta);border-radius:999px;padding:.85rem 1.5rem;width:100%}
+.dark .buscador input{background:#2e0a0880}
+.buscador input::placeholder{color:var(--texto);opacity:.85}
+.resultados{margin-top:.5rem}
+.resultados a{display:block;padding:.8rem 1.5rem;border-radius:12px;text-decoration:none}
+.resultados a:hover,.resultados a:focus-visible{background:var(--mesa)}
+.resultados strong{display:block;color:var(--tinta);text-decoration:underline;text-underline-offset:.2em}
+.resultados p{padding:.8rem 1.5rem}

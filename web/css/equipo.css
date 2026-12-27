@@ -1,0 +1,11 @@
+/* Fotos del equipo y objetivo del proyecto. */
+.equipo{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(10.5rem,1fr));gap:2.5rem 2rem}
+.equipo img,.equipo span{display:grid;place-items:center;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:3px solid var(--chocolate);border-radius:50%;margin-bottom:.9rem}
+.equipo span{background:var(--mesa);color:var(--tinta);font:5rem/1 Bagel,sans-serif}
+.equipo h3{font-size:1.35rem}
+.proyecto{display:grid;grid-template-columns:5fr 7fr;gap:1.5rem 5rem;padding-bottom:5rem}
+
+@media (max-width:860px){
+  .proyecto{grid-template-columns:minmax(0,1fr)}
+  .equipo{grid-template-columns:1fr 1fr}
+}

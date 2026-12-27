@@ -1,0 +1,12 @@
+<p class="entrada">Puesto <strong data-puesto>{{puesto}}</strong> en popularidad y <strong data-visitas>{{visitas}}</strong> visitas al día a su ficha. <span data-fecha>Dato del {{fecha}}.</span></p>
+<figure class="grafico">
+  <figcaption>Visitas diarias a la ficha de ChurrOS en DistroWatch</figcaption>
+  <div class="trazo" tabindex="0" role="img" aria-label="Las visitas diarias pasaron de {{visitas_inicio}} el {{fecha_inicio}} a {{visitas}} el {{fecha}}. Usa las flechas para recorrer los días.">
+    <i style="top:0"></i><i style="top:50%"></i><i class="base" style="top:100%"></i>
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,100 {{linea}} 100,100"/><polyline points="{{linea}}" vector-effect="non-scaling-stroke"/></svg>
+    <b class="punto" style="left:{{ultimo_x}}%;top:{{ultimo_y}}%"></b>{{ejes}}{{meses}}
+    <div class="mira" hidden></div><div class="globo" role="status" hidden></div>
+  </div>
+  <script type="application/json" class="serie">{{datos}}</script>
+  <details><summary>Ver los datos en una tabla</summary><div class="tabla alta" tabindex="0"><table><thead><tr><th>Fecha</th><th>Visitas al día</th><th>Puesto</th></tr></thead><tbody>{{filas}}</tbody></table></div></details>
+</figure>

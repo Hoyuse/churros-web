@@ -1,0 +1,36 @@
+/* Piezas que se repiten: botones, comandos con «Copiar», tablas, pasos y franja de mesa. */
+.boton{display:inline-block;background:var(--accion);color:var(--sobre-accion);font-weight:700;text-decoration:none;padding:.8rem 1.5rem;border:3px solid var(--tinta);border-radius:999px}
+.dark .boton{border-color:transparent}
+.boton:hover{background:color-mix(in srgb,var(--accion),#000 14%)}
+.boton:active{transform:translateY(2px)}
+.enlace{font-weight:700;color:var(--tinta);padding:.6rem 0}
+.acciones{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.75rem}
+.mesa{background:var(--mesa);padding:4.5rem 0 5rem}
+.entrada{margin-top:.8rem;font-size:1.25rem}
+ol{list-style:none;margin:0;padding:0;counter-reset:paso;display:grid;gap:2.5rem}
+ol>li{counter-increment:paso;display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem;position:relative;padding-left:4rem}
+ol>li::before{content:counter(paso);position:absolute;left:0;top:-.5rem;font:3rem/1 Bagel,sans-serif;color:var(--marca)}
+.orden{display:flex;align-items:stretch;background:var(--chocolate);color:#fef5d6;border-radius:8px;overflow:hidden;margin-block:.5rem}
+.orden code{flex:1;min-width:0;overflow-x:auto;white-space:nowrap;padding:.8rem 1rem;font:1rem/1.5 ui-monospace,"Noto Sans Mono",monospace}
+.orden button{flex:none;min-width:6rem;background:none;color:inherit;border:0;border-left:2px solid #fef5d64d;font:700 1rem Atkinson,sans-serif;cursor:pointer}
+.orden button:hover{background:#fef5d626}
+.orden :focus-visible{outline-offset:-4px}
+summary{cursor:pointer;font-weight:700;color:var(--tinta)}
+li details[open]{display:grid;grid-template-columns:minmax(0,1fr)}
+li details p{margin-top:.7rem}
+button.enlace{background:none;border:0;font:700 1.125rem Atkinson,sans-serif;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:2px;cursor:pointer}
+.tabla{position:relative;overflow-x:auto;margin:1.5rem 0}
+table{border-collapse:collapse;width:100%;text-align:left;font-variant-numeric:tabular-nums}
+th,td{padding:.7rem 1.5rem .7rem 0;vertical-align:top}
+thead th{border-bottom:3px solid var(--tinta);color:var(--tinta)}
+tbody tr+tr>*{border-top:1px solid color-mix(in srgb,var(--tinta),transparent 75%)}
+.orden pre{flex:1;min-width:0;margin:0;overflow-x:auto}
+.orden pre code{display:block;width:max-content;white-space:pre;overflow:visible}
+
+@media (max-width:860px){
+  .mesa{padding-top:2.5rem}
+}
+
+@media (max-width:480px){
+  ol>li{padding-left:3rem}
+}

@@ -1,0 +1,13 @@
+/* Portada de la wiki: atajos y capítulos. */
+.portada-wiki{padding-block:4rem;display:grid;gap:4rem}
+.portada-wiki ul{list-style:none;margin:0;padding:0}
+.atajos ul{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem 2rem;margin-top:1.2rem}
+.atajos a{display:block;padding:.4rem 0;font-weight:700;color:var(--tinta)}
+.capitulos{columns:3 17rem;column-gap:3rem}
+.capitulos section{break-inside:avoid;padding-bottom:2.5rem}
+.capitulos h2{font-size:1.5rem;margin-bottom:.6rem}
+.capitulos a{display:block;padding:.3rem 0;text-decoration-thickness:1px}
+
+@media (max-width:860px){
+  .atajos ul{grid-template-columns:1fr}
+}
